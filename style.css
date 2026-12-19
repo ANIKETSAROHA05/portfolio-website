@@ -5,36 +5,72 @@
   padding: 0;
 }
 
-/* Base page styles: clean font, soft background, and dark text */
+/* Base page styles: left-column warm off-white background, right-column dark text */
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  background-color: #f4f7fb;
-  color: #1e293b;
+  background-color: #efeee9;
+  color: #1a1a1a;
   line-height: 1.6;
+  padding-left: 44px;
+  position: relative;
+  min-height: 100vh;
 }
 
-/* Top bar that holds the Resume button on the right */
+/* Single Spiral / Coil Binding along the leftmost edge from top to bottom */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 38px;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1000;
+  background-image:
+    /* Punched hole rings */
+    radial-gradient(circle at 26px 18px, #1a1a1a 4px, #b59e6b 4.5px, #b59e6b 6px, transparent 6.5px),
+    /* Metallic dark wire coil loop */
+    linear-gradient(
+      to bottom,
+      transparent 11px,
+      #1a1a1a 11px,
+      #3a3a3a 13px,
+      #1a1a1a 16px,
+      transparent 16px,
+      transparent 20px,
+      #1a1a1a 20px,
+      #3a3a3a 22px,
+      #1a1a1a 25px,
+      transparent 25px
+    );
+  background-size: 38px 36px;
+  background-repeat: repeat-y;
+}
+
+/* Top bar that holds the Reload and Resume buttons on the right */
 .top-nav {
   display: flex;
   justify-content: flex-end;
+  gap: 12px;
   padding: 20px 28px;
 }
 
 /* Resume button styling */
 .resume-btn {
   display: inline-block;
-  background-color: #1d4ed8;
-  color: #ffffff;
+  background-color: #1a1a1a;
+  color: #efeee9;
+  border: 1.5px solid #b59e6b;
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
   padding: 10px 20px;
   border-radius: 8px;
-  transition: background-color 0.2s ease;
+  transition: opacity 0.2s ease;
 }
 
 .resume-btn:hover {
-  background-color: #1e40af;
+  opacity: 0.85;
 }
 
 /* Main content wrapper: centers everything and limits width */
@@ -52,19 +88,19 @@ body {
 
 .hero h1 {
   font-size: 2.4rem;
-  color: #0f172a;
+  color: #1a1a1a;
   margin-bottom: 8px;
 }
 
 .subtitle {
   font-size: 1.1rem;
-  color: #475569;
+  color: #1a1a1a;
 }
 
 /* Card style used for About, Skills, Projects, and Contact */
 .card {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: #efeee9;
+  border: 1.5px solid #b59e6b;
   border-radius: 12px;
   padding: 24px 28px;
   margin-bottom: 20px;
@@ -72,11 +108,13 @@ body {
 
 .card h2 {
   font-size: 1.25rem;
-  color: #1d4ed8;
+  color: #1a1a1a;
   margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #b59e6b;
 }
 
-/* Skills displayed as clean pill badges */
+/* Skills displayed as pill badges with gold/tan border */
 .skills-list {
   list-style: none;
   display: flex;
@@ -85,15 +123,16 @@ body {
 }
 
 .skills-list li {
-  background-color: #eff6ff;
-  color: #1e40af;
+  background-color: #efeee9;
+  color: #1a1a1a;
+  border: 1px solid #b59e6b;
   padding: 6px 14px;
   border-radius: 20px;
   font-size: 0.95rem;
   font-weight: 500;
 }
 
-/* Projects list with clear spacing between items */
+/* Projects list with gold/tan left border */
 .projects-list {
   list-style: none;
   display: flex;
@@ -103,24 +142,62 @@ body {
 
 .projects-list li {
   padding-left: 14px;
-  border-left: 3px solid #1d4ed8;
+  border-left: 3px solid #b59e6b;
 }
 
-/* Contact links row */
-.contact-links {
+/* Contact header row: Contact title on the left, phone number on the right */
+.contact-header {
   display: flex;
+  justify-content: space-between;
+  align-items: baseline;
   flex-wrap: wrap;
   gap: 16px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #b59e6b;
+}
+
+.contact-header h2 {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.contact-title-group {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.contact-email {
+  color: #1a1a1a;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.contact-phone a {
+  color: #1a1a1a;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* Contact links stacked vertically */
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
 }
 
 .contact-links a {
-  color: #1d4ed8;
-  text-decoration: none;
+  color: #1a1a1a;
+  text-decoration: underline;
   font-weight: 500;
 }
 
 .contact-links a:hover {
-  text-decoration: underline;
+  opacity: 0.7;
 }
 
 /* Footer at the bottom */
@@ -128,7 +205,7 @@ body {
   text-align: center;
   padding: 20px;
   font-size: 0.9rem;
-  color: #64748b;
+  color: #1a1a1a;
 }
 
 /* Responsive adjustments for smaller phone screens */
