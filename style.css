@@ -1,0 +1,152 @@
+/* Reset default browser spacing and use border-box sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base page styles: clean font, soft background, and dark text */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Top bar that holds the Resume button on the right */
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  padding: 20px 28px;
+}
+
+/* Resume button styling */
+.resume-btn {
+  display: inline-block;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.resume-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Main content wrapper: centers everything and limits width */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 20px 48px;
+}
+
+/* Header section with name and one-line title */
+.hero {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #475569;
+}
+
+/* Card style used for About, Skills, Projects, and Contact */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  color: #1d4ed8;
+  margin-bottom: 12px;
+}
+
+/* Skills displayed as clean pill badges */
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  background-color: #eff6ff;
+  color: #1e40af;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Projects list with clear spacing between items */
+.projects-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.projects-list li {
+  padding-left: 14px;
+  border-left: 3px solid #1d4ed8;
+}
+
+/* Contact links row */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contact-links a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+/* Footer at the bottom */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* Responsive adjustments for smaller phone screens */
+@media (max-width: 600px) {
+  .top-nav {
+    padding: 16px 20px;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
