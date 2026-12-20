@@ -1,88 +1,255 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Character encoding and mobile viewport settings -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Aniket Saroha, Computer Science student specializing in AI and Machine Learning.">
   <title>Aniket Saroha — Portfolio</title>
-
-  <!-- Link to the external CSS file for styling -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2250%22 fill=%22%23171916%22/><text x=%2250%22 y=%2264%22 text-anchor=%22middle%22 font-size=%2242%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22white%22>AS</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Top navigation bar with Reload and Resume buttons on the top right -->
-  <nav class="top-nav">
-    <a href="index.html" class="resume-btn">Refresh</a>
-    <a href="resume.pdf" class="resume-btn">Resume</a>
+  <nav class="top-nav" aria-label="Primary navigation">
+    <a class="brand" href="#main-content" aria-label="Aniket Saroha, back to top">AS</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="button button-secondary" type="button" popovertarget="cea-details" popovertargetaction="show">CEA</button>
+      <a class="button button-primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    </div>
   </nav>
 
-  <!-- Main container to keep the page centered and clean -->
-  <main class="container">
-
-    <!-- Header section: Your name and one-line title -->
-    <header class="hero">
-      <h1>Aniket Saroha</h1>
-      <p class="subtitle">First-Year B.Tech CSE (AI &amp; ML) Student</p>
-    </header>
-
-    <!-- About Me section: 2-3 sentences introducing yourself -->
-    <section id="about" class="card">
-      <h2>About Me</h2>
-      <p>
-        I am a first-year Computer Science student at Newton School of Technology, SVYASA University in Bengaluru, focusing on AI and Machine Learning. I enjoy exploring how language models work, practicing problem solving, and building small projects in Python. Outside of coding, I like playing chess and badminton.
-      </p>
+  <main id="main-content">
+    <section id="cea-details" class="project-details cea-details" popover="auto" role="dialog" aria-labelledby="cea-title">
+      <div class="project-details-top">
+        <p class="project-meta">A snapshot of what I’m exploring</p>
+        <span class="cea-mark" aria-hidden="true">CEA</span>
+      </div>
+      <h2 id="cea-title">Current Exploration Areas</h2>
+      <p class="project-details-intro">This is a space for the areas I’m learning about, building in, or curious to explore next. It brings together the work and interests that show my progress beyond coursework and project summaries.</p>
+      <div class="cea-focus-grid">
+        <article>
+          <h3>Learning</h3>
+          <p>Building a foundation in computer science, AI and machine learning, and how large language models work.</p>
+        </article>
+        <article>
+          <h3>Building</h3>
+          <p>Exploring ideas through hands-on projects, hackathon work, and small experiments.</p>
+        </article>
+        <article>
+          <h3>Practising</h3>
+          <p>Strengthening problem-solving skills through algorithms and competitive programming.</p>
+        </article>
+      </div>
+      <div class="cea-certificates">
+        <div class="certificates-heading">
+          <h3>Certificates</h3>
+          <p>Participation certificates from recent inter-college events.</p>
+        </div>
+        <ul class="certificate-list">
+          <li class="certificate-row">
+            <div class="certificate-info">
+              <h4>Tata Imagination Challenge 2026</h4>
+              <p>Participated in the Tata Quiz as a student from Newton School of Technologies. Issued 24 November 2026 by Tata Group.</p>
+            </div>
+            <a class="button button-secondary certificate-button" href="certificates/tata-imagination-challenge-2026.png" target="_blank" rel="noopener noreferrer">View Certificate <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="certificate-row">
+            <div class="certificate-info">
+              <h4>RRR-A Game Jam</h4>
+              <p>Participated as part of Team Jai Ho from Newton School of Technologies in the event organized by IIT (ISM) Dhanbad. Issued 14 October 2026.</p>
+            </div>
+            <a class="button button-secondary certificate-button" href="certificates/rrr-a-game-jam-2026.png" target="_blank" rel="noopener noreferrer">View Certificate <span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+      </div>
+      <button class="project-close" type="button" popovertarget="cea-details" popovertargetaction="hide">Close <span aria-hidden="true">×</span></button>
     </section>
 
-    <!-- Skills section: A simple list of 3-5 skills -->
-    <section id="skills" class="card">
-      <h2>Skills</h2>
-      <ul class="skills-list">
+    <header class="hero">
+      <div class="hero-main">
+        <p class="eyebrow">Computer Science · AI &amp; ML</p>
+        <h1>Hi, I'm <span>Aniket Saroha.</span></h1>
+        <p class="hero-summary">I build practical software and explore how AI systems understand, reason, and generate language.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View projects</a>
+          <a class="button button-secondary" href="mailto:sarohaaniket05@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <aside class="hero-profile" aria-labelledby="profile-heading">
+        <p class="profile-kicker">Currently studying</p>
+        <h2 id="profile-heading">Research &amp; Experience</h2>
+        <p class="profile-degree">B.Tech · Computer Science (AI &amp; ML)</p>
+        <p class="profile-school">Newton School of Technology<br>SVYASA University · Bengaluru</p>
+        <div class="profile-divider"></div>
+        <p class="profile-note">First-year student building a foundation in computer science and exploring AI through coursework and hands-on projects.</p>
+      </div>
+    </header>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="section-label">01</p>
+        <h2>About</h2>
+      </div>
+      <div class="about-layout">
+        <p class="about-lead">A first-year Computer Science student turning curiosity into working projects.</p>
+        <p>I study at Newton School of Technology, SVYASA University in Bengaluru, where I focus on AI and Machine Learning. I enjoy understanding language models, solving algorithmic problems, and building small tools in Python. Away from my screen, I play chess and badminton.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="section-label">02</p>
+        <h2>Skills</h2>
+      </div>
+      <ul class="skills-list" aria-label="Technical skills">
         <li>Python</li>
-        <li>HTML</li>
-        <li>Git / GitHub</li>
+        <li>HTML &amp; CSS</li>
+        <li>Git &amp; GitHub</li>
         <li>macOS Terminal</li>
         <li>Problem Solving</li>
       </ul>
     </section>
 
-    <!-- Projects section: Projects and activities, one line each -->
-    <section id="projects" class="card">
-      <h2>Projects</h2>
-      <ul class="projects-list">
-        <li>
-          <strong>CNEW — Trends Platform</strong> — Built the frontend and backend for a platform displaying the top 10 trends by section at the IIT Dhanbad AI Hackathon (Oct 2026).
-        </li>
-        <li>
-          <strong>LLM Playground &amp; Pipeline Explorer</strong> — Small Python projects exploring how text is tokenized and how language models generate responses.
-        </li>
-        <li>
-          <strong>Competitive Programming</strong> — Solving algorithmic problems on Codeforces and CodeChef, including participating in ICPC Amritapuri online regionals.
-        </li>
-      </ul>
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="section-label">03</p>
+        <h2>Projects &amp; work</h2>
+      </div>
+      <div class="projects-grid">
+        <article>
+          <button class="project-card" type="button" popovertarget="cnew-details" popovertargetaction="show">
+            <span class="project-meta"><span>Hackathon</span><span>2026</span></span>
+            <span class="project-title" role="heading" aria-level="3">CNEW — Trends Platform</span>
+            <span class="project-summary">A trends platform concept built at the IIT Dhanbad AI Hackathon, with the goal of growing it into an open-source, real-world project.</span>
+            <span class="tags" aria-label="Project areas">
+              <span>Frontend</span>
+              <span>Backend</span>
+            </span>
+            <span class="project-open">Explore project <span aria-hidden="true">↗</span></span>
+          </button>
+        </article>
+
+        <article>
+          <button class="project-card" type="button" popovertarget="llm-details" popovertargetaction="show">
+            <span class="project-meta"><span>Learning tool</span><span>AI</span></span>
+            <span class="project-title" role="heading" aria-level="3">LLM Playground</span>
+            <span class="project-summary">An interactive browser playground for exploring prompts, model responses, and live token streaming.</span>
+            <span class="tags" aria-label="Project areas">
+              <span>JavaScript</span>
+              <span>Groq API</span>
+            </span>
+            <span class="project-open">Explore project <span aria-hidden="true">↗</span></span>
+          </button>
+        </article>
+
+        <article>
+          <button class="project-card" type="button" popovertarget="contests-details" popovertargetaction="show">
+            <span class="project-meta"><span>Competitive programming</span><span>Ongoing</span></span>
+            <span class="project-title" role="heading" aria-level="3">Algorithms &amp; Contests</span>
+            <span class="project-summary">Practicing algorithms through coding challenges and online contests on Codeforces and CodeChef.</span>
+            <span class="tags" aria-label="Platforms">
+              <span>Codeforces</span>
+              <span>CodeChef</span>
+            </span>
+            <span class="project-open">Explore profiles <span aria-hidden="true">↗</span></span>
+          </button>
+        </article>
+      </div>
+
+      <section id="cnew-details" class="project-details" popover="auto" role="dialog" aria-labelledby="cnew-title">
+        <div class="project-details-top">
+          <p class="project-meta">Hackathon project · 2026</p>
+          <a class="button button-primary project-visit" href="https://github.com/ANIKETSAROHA05/CNEW-EDGE" target="_blank" rel="noopener noreferrer">Visit repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <h3 id="cnew-title">CNEW — Trends Platform</h3>
+        <p class="project-details-intro">A trends platform developed at the IIT Dhanbad AI Hackathon, with the aim of growing the idea into an open-source, real-world project.</p>
+        <div class="project-details-copy">
+          <div>
+            <h4>What it does</h4>
+            <p>Organizes trending topics into sections and surfaces the top 10 trends in each section, helping visitors scan what is attracting attention.</p>
+          </div>
+          <div>
+            <h4>How and why</h4>
+            <p>The hackathon work covered frontend and backend development. The repository is the starting point for continuing the platform as an open-source project with practical, real-world use.</p>
+          </div>
+        </div>
+        <button class="project-close" type="button" popovertarget="cnew-details" popovertargetaction="hide">Close <span aria-hidden="true">×</span></button>
+      </section>
+
+      <section id="llm-details" class="project-details" popover="auto" role="dialog" aria-labelledby="llm-title">
+        <div class="project-details-top">
+          <p class="project-meta">Educational web app · LLMs</p>
+          <a class="button button-primary project-visit" href="https://github.com/ANIKETSAROHA05/llm-playground" target="_blank" rel="noopener noreferrer">Visit repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <h3 id="llm-title">LLM Playground</h3>
+        <p class="project-details-intro">A browser-based learning tool for experimenting with prompts and seeing how a language model responds in real time.</p>
+        <div class="project-details-copy">
+          <div>
+            <h4>What it does</h4>
+            <p>It sends prompts to Groq and streams generated text as it arrives. It also examines prompt patterns, reports token and generation-speed measurements, and provides controls for stopping a response.</p>
+          </div>
+          <div>
+            <h4>How and why</h4>
+            <p>The app runs in the browser with no project dependencies or backend proxy. Users provide their own Groq API key at runtime. It was made as teaching material to make prompt engineering, streaming, and model capabilities easier to explore.</p>
+          </div>
+        </div>
+        <button class="project-close" type="button" popovertarget="llm-details" popovertargetaction="hide">Close <span aria-hidden="true">×</span></button>
+      </section>
+
+      <section id="contests-details" class="project-details" popover="auto" role="dialog" aria-labelledby="contests-title">
+        <div class="project-details-top">
+          <p class="project-meta">Ongoing practice · Competitive programming</p>
+          <div class="project-profile-links">
+            <a class="button button-primary project-visit" href="https://codeforces.com/profile/Saroha08" target="_blank" rel="noopener noreferrer">Visit Codeforces <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary project-visit" href="https://www.codechef.com/users/extra_wolf_69" target="_blank" rel="noopener noreferrer">Visit CodeChef <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <h3 id="contests-title">Algorithms &amp; Contests</h3>
+        <p class="project-details-intro">Regular algorithm practice through online problem-solving platforms and timed programming contests.</p>
+        <div class="project-details-copy">
+          <div>
+            <h4>What it involves</h4>
+            <p>Working through programming challenges on Codeforces and CodeChef, applying algorithms and problem-solving techniques to different tasks.</p>
+          </div>
+          <div>
+            <h4>Where to follow</h4>
+            <p>Aniket has also participated in the ICPC Amritapuri online regionals. Use the profile links above to view the Codeforces and CodeChef accounts.</p>
+          </div>
+        </div>
+        <button class="project-close" type="button" popovertarget="contests-details" popovertargetaction="hide">Close <span aria-hidden="true">×</span></button>
+      </section>
     </section>
 
-    <!-- Contact section: Profile links, email, and phone number -->
-    <section id="contact" class="card">
-      <div class="contact-header">
-        <h2>Contact</h2>
-        <a class="contact-email" href="mailto:sarohaaniket05@gmail.com">sarohaaniket05@gmail.com</a>
-        <span class="contact-phone"><strong>Phone:</strong> <a href="tel:9050055211">9050055211</a></span>
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <p class="section-label">04</p>
+        <h2>Let's connect</h2>
       </div>
-      <div class="contact-links">
-        <div><strong>GitHub:</strong> <a href="https://github.com/ANIKETSAROHA05" target="_blank" rel="noopener noreferrer">https://github.com/ANIKETSAROHA05</a></div>
-        <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aniket-saroha-356817431" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/aniket-saroha-356817431</a></div>
-        <div><strong>Codeforces:</strong> <a href="https://codeforces.com/profile/Saroha08" target="_blank" rel="noopener noreferrer">https://codeforces.com/profile/Saroha08</a></div>
-        <div><strong>CodeChef:</strong> <a href="https://www.codechef.com/users/extra_wolf_69" target="_blank" rel="noopener noreferrer">https://www.codechef.com/users/extra_wolf_69</a></div>
+      <div class="contact-layout">
+        <div>
+          <p class="contact-lead">Have a project, opportunity, or an interesting idea?</p>
+          <a class="email-link" href="mailto:sarohaaniket05@gmail.com">sarohaaniket05@gmail.com</a>
+          <a class="phone-link" href="tel:+919050055211">+91 90500 55211</a>
+        </div>
+        <div class="social-links" aria-label="Social profiles">
+          <a href="https://github.com/ANIKETSAROHA05" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/aniket-saroha-356817431" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://codeforces.com/profile/Saroha08" target="_blank" rel="noopener noreferrer">Codeforces <span aria-hidden="true">↗</span></a>
+          <a href="https://www.codechef.com/users/extra_wolf_69" target="_blank" rel="noopener noreferrer">CodeChef <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
-
   </main>
 
-  <!-- Simple footer at the bottom of the page -->
   <footer class="footer">
     <p>Aniket Saroha</p>
   </footer>
-
 </body>
 </html>

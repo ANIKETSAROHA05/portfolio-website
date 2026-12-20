@@ -6,7 +6,8 @@ A clean, responsive one-page personal portfolio website built with pure HTML and
 
 - `index.html` — Page structure and content with beginner-friendly comments.
 - `style.css` — Responsive styling and color theme.
-- `resume.pdf` — Resume linked from the **Resume** button in the top-right corner.
+- `resume.pdf` — Resume opened from the **Resume** button in the top-right corner.
+- `certificates/` — Certificate images opened from the **View Certificate** links in the CEA panel.
 
 ## Run Locally
 
@@ -21,4 +22,5 @@ A clean, responsive one-page personal portfolio website built with pure HTML and
 
 - **Your details:** Edit `index.html` to update your name, title, About Me, Skills, Projects, and Contact links.
 - **Your resume:** Replace `resume.pdf` with your own resume file (keep the filename `resume.pdf`, or update the `href` in `index.html`).
+- **Your certificates:** Replace the images in `certificates/` or update their links and descriptions in the CEA panel in `index.html`.
 - **Colors:** Update the color values in `style.css` to match your preferred theme.
